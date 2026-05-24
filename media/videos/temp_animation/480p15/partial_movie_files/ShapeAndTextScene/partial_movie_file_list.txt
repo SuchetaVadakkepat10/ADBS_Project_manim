@@ -1,0 +1,12 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/1584795214_2962961973_223132457.mp4'
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/4072820271_2176129907_1965509062.mp4'
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/4072820271_2924579097_7033004.mp4'
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/4072820271_363795824_426947682.mp4'
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/4072820271_667144672_4209259920.mp4'
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/4072820271_1927845395_1685858769.mp4'
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/4072820271_2341082278_372416587.mp4'
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/4072820271_3263719613_2283626631.mp4'
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/4072820271_380563454_4054415403.mp4'
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/4072820271_3620504728_921552817.mp4'
+file 'file:C:/Users/Sucheta V/Documents/Masters/Semester 2/ADBMS/Final_Project/media/videos/temp_animation/480p15/partial_movie_files/ShapeAndTextScene/4072820271_667144672_3632911068.mp4'
